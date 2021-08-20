@@ -1,6 +1,6 @@
 ecc_finder Version: [v1.0.0](https://github.com/njaupan/ecc_finder/tag/v1.0.0)
 
-ecc_finder offers a map module that uses a reference genome to identify eccDNA loci.
+ecc_finder identifies eccDNA loci by mapping to a reference genome.
 
 ## Usage
 
