@@ -1,7 +1,4 @@
 ecc_finder Version: [v1.0.0](https://github.com/njaupan/ecc_finder/tag/v1.0.0)
-
-![descriptive diagram](https://raw.githubusercontent.com/malonge/RagTag/master/logo/descriptive_diagram_correct.svg)
-
 ecc_finder offers a map module that uses a reference genome to identify ccDNA loci.
 
 ## Usage
