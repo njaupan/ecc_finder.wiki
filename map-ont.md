@@ -32,7 +32,7 @@ validation options:
   -P INT             maximum period size of tandem repeat (<=4294967295) [100K], note capital P
   --min-read INT     filter locus by unique mapped read number [3]
   --min-bound FLT    filter locus at regions by boundary coverage [0.8]
-  --min-cov FLT      filter locus at regions by raw read coverage level [AUTO]
+  --min-cov FLT      filter locus at regions by raw read coverage [AUTO]
 
 output options:
   -o PATH            output directory [./eccFinder_output]
