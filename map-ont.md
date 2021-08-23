@@ -53,11 +53,12 @@ Use `-t` to set the number of threads Minimap2 uses for mapping. The `--mm2-para
 
 ## Output
 All output is in `eccFinder_output`, or whichever directory `-o` specifies.
-**eccDNA.fasta**
+
+**ecc_finder.fasta**
 
 >The eccDNA locus in FASTA format.
 
-**eccDNA.csv**
+**ecc_finder.csv**
 
 >The eccDNA locus in csv format.
 
