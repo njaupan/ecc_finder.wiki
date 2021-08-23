@@ -5,7 +5,7 @@ ecc_finder identifies eccDNA loci by mapping to a reference genome.
 ## Usage
 
 ```
-usage: python eccFinder_map-ont.py <reference.idx> <query.fq>
+usage: python eccFinder_map-ont.py <reference.idx> <query.fq> (options)
 
 A tool to detect eccDNA loci using ONT sequencing
 
