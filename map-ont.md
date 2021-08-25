@@ -74,3 +74,4 @@ All output is in `eccFinder_output`, or whichever directory `-o` specifies.
 |7  |int   |eccDNA sequence length                    |
 
 ## Determining repeat unit boundary using Tidehunter
+<img width="433" alt="Determining_repeat_unit_tidehunter" src="https://user-images.githubusercontent.com/8072119/130788739-9d5a5fe8-f971-47c6-926a-8b8e3d1716b4.png">
