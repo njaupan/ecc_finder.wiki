@@ -73,5 +73,5 @@ All output is in `eccFinder_output`, or whichever directory `-o` specifies.
 |6  |int   |read coverage at the locus                |
 |7  |int   |eccDNA sequence length                    |
 
-## Determining repeat unit boundary using Tidehunter
-<img width="433" alt="Determining_repeat_unit_tidehunter" src="https://github.com/njaupan/ecc_finder/blob/main/Determining_repeat_unit_tidehunter.jpeg">
+## Long read pipeline algorithm overview of ecc_finder.
+<img width="433" alt="Long read pipeline algorithm overview" src="https://github.com/njaupan/ecc_finder/blob/main/Determining_repeat_unit_tidehunter.jpeg">
