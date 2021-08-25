@@ -72,3 +72,5 @@ All output is in `eccFinder_output`, or whichever directory `-o` specifies.
 |5  |int   |repeat units of all circular reads        |
 |6  |int   |read coverage at the locus                |
 |7  |int   |eccDNA sequence length                    |
+
+## Determining repeat unit boundary using Tidehunter
