@@ -2,6 +2,9 @@ ecc_finder Version: [v1.0.0](https://github.com/njaupan/ecc_finder/tag/v1.0.0)
 
 ecc_finder identifies eccDNA loci by mapping to a reference genome.
 
+## Long-read pipeline algorithm overview of ecc_finder.
+<img width="483" alt="Long read pipeline algorithm overview" src="https://github.com/njaupan/ecc_finder/blob/main/Long_read_pipeline.png">
+
 ## Usage
 
 ```
@@ -72,6 +75,3 @@ All output is in `eccFinder_output`, or whichever directory `-o` specifies.
 |5  |int   |repeat units of all circular reads        |
 |6  |int   |read coverage at the locus                |
 |7  |int   |eccDNA sequence length                    |
-
-## Long read pipeline algorithm overview of ecc_finder.
-<img width="543" alt="Long read pipeline algorithm overview" src="https://github.com/njaupan/ecc_finder/blob/main/Long_read_pipeline.png">
