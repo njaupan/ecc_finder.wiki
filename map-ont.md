@@ -74,4 +74,4 @@ All output is in `eccFinder_output`, or whichever directory `-o` specifies.
 |7  |int   |eccDNA sequence length                    |
 
 ## Long read pipeline algorithm overview of ecc_finder.
-<img width="433" alt="Long read pipeline algorithm overview" src="https://github.com/njaupan/ecc_finder/blob/main/Determining_repeat_unit_tidehunter.jpeg">
+<img width="433" alt="Long read pipeline algorithm overview" src="https://github.com/njaupan/ecc_finder/blob/main/Long_read_pipeline.png">
