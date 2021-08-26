@@ -1,10 +1,8 @@
 ecc_finder Version: [v1.0.0](https://github.com/njaupan/ecc_finder/tag/v1.0.0)
 
-ecc_finder identifies eccDNA loci by mapping to a reference genome.
+ecc_finder identifies eccDNA loci using short and long reads.
 
 ## Long read mapping 
-
-ecc_finder Version: [v1.0.0](https://github.com/njaupan/ecc_finder/tag/v1.0.0)
 
 To identify eccDNA loci by mapping to a reference genome.
 
