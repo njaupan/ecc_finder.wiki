@@ -2,7 +2,7 @@ ecc_finder Version: [v1.0.0](https://github.com/njaupan/ecc_finder/tag/v1.0.0)
 
 To identify eccDNA loci by mapping to a reference genome.
 
-## Long-read pipeline algorithm overview of ecc_finder.
+## Algorithm overview.
 <img width="483" alt="Long read pipeline algorithm overview" src="https://github.com/njaupan/ecc_finder/blob/main/Long_read_pipeline.png">
 
 
