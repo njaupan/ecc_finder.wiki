@@ -9,8 +9,7 @@ ecc_finder Version: [v1.0.0](https://github.com/njaupan/ecc_finder/tag/v1.0.0)
 To identify eccDNA loci by mapping to a reference genome.
 
 ### Algorithm overview.
-<img width="453" alt="Long read pipeline algorithm overview" src="https://github.com/njaupan/ecc_finder/blob/main/Long_read_pipeline.png">
-
+<img width="453" alt="Long read pipeline algorithm overview" src="https://github.com/njaupan/ecc_finder/blob/main/log/Long_read_pipeline.png">
 ### Usage 
 Usage option in detail: [map-ont](https://github.com/njaupan/ecc_finder/wiki/map-ont)
 
@@ -38,7 +37,7 @@ All output is in `eccFinder_output`, or whichever directory `-o` specifies.
 ## Short read mapping 
 
 ### Algorithm overview.
-<img width="453" alt="Long read pipeline algorithm overview" src="https://github.com/njaupan/ecc_finder/blob/main/Short_read_pipeline.png">
+<img width="453" alt="Long read pipeline algorithm overview" src="https://github.com/njaupan/ecc_finder/blob/main/log/Short_read_pipeline.png">
 
 ### Usage 
 
@@ -47,6 +46,9 @@ usage: ecc_finder.py map-sr <reference.idx> <query.fq> (option)
 
 ```
 ## Long read assembly 
+### Algorithm overview.
+<img width="453" alt="Long read pipeline algorithm overview" src="https://github.com/njaupan/ecc_finder/blob/main/log/Assembly.png">
+
 ### Usage 
 [asm-ont](https://github.com/njaupan/ecc_finder/wiki/asm-ont)
 
@@ -55,6 +57,9 @@ usage: ecc_finder.py asm-ont <query.fq> (option)
 
 ```
 ## Short read assembly 
+### Algorithm overview.
+<img width="453" alt="Long read pipeline algorithm overview" src="https://github.com/njaupan/ecc_finder/blob/main/log/Assembly.png">
+
 ### Usage 
 
 ```
