@@ -75,27 +75,10 @@ Use the `-x` option to add the "ecc.ont" prefix to each sequence in the output.
 #### mapping options
 Use `-t` to set the number of threads Minimap2 uses for mapping. The `--mm2-params` options allow one to specify custom alignment parameters for Minimap2, such as --split-prefix=tmp for large genome
 
-### Output
+#### Output
 All output is in `eccFinder_output`, or whichever directory `-o` specifies.
-
 **Ecc.ont.fasta**
-
->The eccDNA locus in FASTA format.
-
 **Ecc.ont.csv**
-
->The eccDNA locus in csv format.
-
-
-|Col|Type  |Description                               |
-|--:|:----:|:-----------------------------------------|
-|1  |string|Reference sequence name                   |
-|2  |int   |Reference start on original strand        |
-|3  |int   |Reference start on original strand        |
-|4  |int   |Circular read number at the locus         |
-|5  |int   |Repeat units of all circular reads        |
-|6  |int   |Read coverage at the locus                |
-|7  |int   |EccDNA sequence length                    |
 
 ## Short read mapping 
 [map-sr](https://github.com/njaupan/ecc_finder/map-sr) 
@@ -120,7 +103,7 @@ All output is in `eccFinder_output`, or whichever directory `-o` specifies.
 |1  |string|Reference sequence name                   |
 |2  |int   |Reference start on original strand        |
 |3  |int   |Reference start on original strand        |
-|4  |int   |circular read number at the locus         |
-|5  |int   |repeat units of all circular reads        |
-|6  |int   |read coverage at the locus                |
-|7  |int   |eccDNA sequence length                    |
+|4  |int   |Circular read number at the locus         |
+|5  |int   |Repeat units of all circular reads        |
+|6  |int   |Read coverage at the locus                |
+|7  |int   |EccDNA sequence length                    |
