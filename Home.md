@@ -47,7 +47,7 @@ usage: ecc_finder.py map-sr <reference.idx> <query.fq> (option)
 ```
 ## Long read assembly 
 ### Algorithm overview.
-<img width="453" alt="Long read pipeline algorithm overview" src="https://github.com/njaupan/ecc_finder/blob/main/log/Assembly.png">
+<img width="353" alt="Long read pipeline algorithm overview" src="https://github.com/njaupan/ecc_finder/blob/main/log/Assembly.png">
 
 ### Usage 
 [asm-ont](https://github.com/njaupan/ecc_finder/wiki/asm-ont)
@@ -58,7 +58,7 @@ usage: ecc_finder.py asm-ont <query.fq> (option)
 ```
 ## Short read assembly 
 ### Algorithm overview.
-<img width="453" alt="Long read pipeline algorithm overview" src="https://github.com/njaupan/ecc_finder/blob/main/log/Assembly.png">
+<img width="353" alt="Long read pipeline algorithm overview" src="https://github.com/njaupan/ecc_finder/blob/main/log/Assembly.png">
 
 ### Usage 
 
