@@ -53,6 +53,7 @@ usage: ecc_finder.py asm-sr <query.fq> (option)
 
 ## Output
 All output is in `eccFinder_output`, or whichever directory `-o` specifies.
+
 **eccDNA.fasta**
 
 >The eccDNA locus in FASTA format.
