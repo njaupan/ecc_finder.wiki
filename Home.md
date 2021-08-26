@@ -14,8 +14,6 @@ To identify eccDNA loci by mapping to a reference genome.
 ### Usage 
 Usage in details, click [map-ont](https://github.com/njaupan/ecc_finder/wiki/map-ont)
 
-#### [map-ont](https://github.com/njaupan/ecc_finder/wiki/map-ont)
-
 ```
 usage: ecc_finder.py map-ont <reference.idx> <query.fq> (option)
 
