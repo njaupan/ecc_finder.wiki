@@ -20,7 +20,7 @@ usage: ecc_finder.py map-ont <reference.idx> <query.fq> (option)
 ```
 
 ## Short read mapping 
-
+### Algorithm overview.
 <img width="453" alt="Long read pipeline algorithm overview" src="https://github.com/njaupan/ecc_finder/blob/main/log/Short_read_pipeline.png">
 
 ### Usage 
@@ -40,7 +40,7 @@ usage: ecc_finder.py asm-ont <query.fq> (option)
 
 ```
 ## Short read assembly 
-### Algorithm overview.
+
 <img width="353" alt="Long read pipeline algorithm overview" src="https://github.com/njaupan/ecc_finder/blob/main/log/Assembly.png">
 
 ### Usage 
