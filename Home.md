@@ -64,7 +64,7 @@ output options:
 ** The reference idx and query files are required **
 ```
 
-##### mapping options
+#### mapping options
 ecc_finder maps sequences in `<query.fa>` when they continously map to `<reference.idx>`. These files can be uncompressed or bgzipped. 
 Use `-t` to set the number of threads Minimap2 uses for mapping. The `--mm2-params` options allow one to specify custom alignment parameters for Minimap2, such as --split-prefix=tmp for large genome. Use `-a` to set minimum alignment length for query. 
 
@@ -74,8 +74,7 @@ Use the `-x` option to add the "ecc.ont" prefix to each sequence in the output.
 
 #### Output
 All output is in `eccFinder_output`, or whichever directory `-o` specifies.
-**Ecc.ont.fasta**
-**Ecc.ont.csv**
+>The eccDNA locus in FASTA and csv format.
 
 ## Short read mapping 
 [map-sr](https://github.com/njaupan/ecc_finder/map-sr) 
