@@ -33,6 +33,7 @@ All output is in `eccFinder_output`, or whichever directory `-o` specifies.
 
 ## Short read mapping 
 [map-sr](https://github.com/njaupan/ecc_finder/map-sr) 
+### Usage 
 
 ```
 usage: ecc_finder.py map-sr <reference.idx> <query.fq> (option)
@@ -40,13 +41,14 @@ usage: ecc_finder.py map-sr <reference.idx> <query.fq> (option)
 ```
 ## Long read assembly 
 [asm-ont](https://github.com/njaupan/ecc_finder/wiki/asm-ont)
-
+### Usage 
 ```
 usage: ecc_finder.py asm-ont <query.fq> (option)
 
 ```
 ## Short read assembly 
 [asm-sr](https://github.com/njaupan/ecc_finder/asm-sr) 
+### Usage 
 
 ```
 usage: ecc_finder.py asm-sr <query.fq> (option)
