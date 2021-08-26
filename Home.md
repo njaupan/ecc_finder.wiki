@@ -65,15 +65,12 @@ output options:
 ```
 
 ##### mapping options
-ecc_finder maps sequences in `<query.fa>` when they continously map to `<reference.idx>`. These files can be uncompressed or bgzipped. Use `-l` to set minimum alignment length for query. For each query sequence, syntenic alignments within `-g` bp of each other are merged into longer alignments, default 100bp. 
-
+ecc_finder maps sequences in `<query.fa>` when they continously map to `<reference.idx>`. These files can be uncompressed or bgzipped. 
+Use `-t` to set the number of threads Minimap2 uses for mapping. The `--mm2-params` options allow one to specify custom alignment parameters for Minimap2, such as --split-prefix=tmp for large genome. Use `-a` to set minimum alignment length for query. 
 
 #### input/output options
 By default, ecc_finder places all output and intermediate files in a directory named `eccFinder_output `, but this can be changed with `-o`. ecc_finder will not overwrite intermediate files that already exist in the output directory. This is to save time producing expensive alignment files. Users can set `-w` to overwrite any preexisting files.
-
 Use the `-x` option to add the "ecc.ont" prefix to each sequence in the output.
-#### mapping options
-Use `-t` to set the number of threads Minimap2 uses for mapping. The `--mm2-params` options allow one to specify custom alignment parameters for Minimap2, such as --split-prefix=tmp for large genome
 
 #### Output
 All output is in `eccFinder_output`, or whichever directory `-o` specifies.
