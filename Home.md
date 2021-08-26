@@ -9,10 +9,10 @@ ecc_finder Version: [v1.0.0](https://github.com/njaupan/ecc_finder/tag/v1.0.0)
 To identify eccDNA loci by mapping to a reference genome.
 
 ### Algorithm overview.
-[Algorithm overview](https://github.com/njaupan/ecc_finder/map-ont) 
+Algorithm:[map-ont](https://github.com/njaupan/ecc_finder/map-ont) 
 
 ### Usage 
-[Detail usage](https://github.com/njaupan/ecc_finder/map-ont)
+Usage option in detail: [map-ont](https://github.com/njaupan/ecc_finder/map-ont)
 
 ```
 usage: ecc_finder.py map-ont <reference.idx> <query.fq> (option)
