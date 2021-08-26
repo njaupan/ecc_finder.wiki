@@ -32,6 +32,10 @@ All output is in `eccFinder_output`, or whichever directory `-o` specifies.
 >The eccDNA locus in FASTA and csv format.
 
 ## Short read mapping 
+
+### Algorithm overview.
+<img width="453" alt="Long read pipeline algorithm overview" src="https://github.com/njaupan/ecc_finder/blob/main/Short_read_pipeline.png">
+
 ### Usage 
 
 ```
