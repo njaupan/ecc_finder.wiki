@@ -2,10 +2,14 @@ ecc_finder Version: [v1.0.0](https://github.com/njaupan/ecc_finder/tag/v1.0.0)
 
 ecc_finder identifies eccDNA loci by mapping to a reference genome.
 
-## Long read mapping [map-ont](https://github.com/njaupan/ecc_finder/wiki/map-ont)
-## Short read mapping [map-sr](https://github.com/njaupan/ecc_finder/map-sr) 
-## Long read assembly [asm-ont](https://github.com/njaupan/ecc_finder/wiki/asm-ont)
-## Short read assembly [asm-sr](https://github.com/njaupan/ecc_finder/asm-sr) 
+## Long read mapping 
+[map-ont](https://github.com/njaupan/ecc_finder/wiki/map-ont)
+## Short read mapping 
+[map-sr](https://github.com/njaupan/ecc_finder/map-sr) 
+## Long read assembly 
+[asm-ont](https://github.com/njaupan/ecc_finder/wiki/asm-ont)
+## Short read assembly 
+[asm-sr](https://github.com/njaupan/ecc_finder/asm-sr) 
 
 ## Output
 All output is in `eccFinder_output`, or whichever directory `-o` specifies.
