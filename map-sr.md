@@ -12,11 +12,12 @@ usage: ecc_finder.py map-sr <reference.idx> <query.fq> (option)
 
 ## Output
 All output is in `eccFinder_output`, or whichever directory `-o` specifies.
-**eccDNA.fasta**
+
+**ecc.sr.fasta**
 
 >The eccDNA locus in FASTA format.
 
-**eccDNA.csv**
+**ecc.sr.csv**
 
 >The eccDNA locus in csv format.
 
