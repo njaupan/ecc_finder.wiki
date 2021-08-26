@@ -61,7 +61,7 @@ output options:
 
 ## mapping options
 ecc_finder maps sequences in `<query.fa>` to the index file of reference `<reference.idx>`. The <query.fa> files can be uncompressed or bgzipped. 
-For large genome, specify `--split-prefix=tmp` in the `--mm2-params` options for Minimap2. Use `-a` to set minimum alignment length for query to remove satellites. 
+Use `-a` to set minimum alignment length for query to remove satellites. 
 
 ## input/output options
 By default, ecc_finder places all output and intermediate files in a directory named `eccFinder_output `, but this can be changed with `-o`. ecc_finder will not overwrite intermediate files that already exist in the output directory. This is to save time producing expensive alignment files. Users can set `-w` to overwrite any preexisting files.
