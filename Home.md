@@ -22,6 +22,7 @@ usage: ecc_finder.py map-ont <reference.idx> <query.fq> (option)
 <img width="453" alt="Long read pipeline algorithm overview" src="https://github.com/njaupan/ecc_finder/blob/main/log/Short_read_pipeline.png">
 
 ### Usage 
+Usage in details, please see the [map-sr](https://github.com/njaupan/ecc_finder/wiki/map-sr)
 
 ```
 usage: ecc_finder.py map-sr <reference.idx> <query.fq> (option)
