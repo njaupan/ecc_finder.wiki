@@ -9,39 +9,54 @@ To identify eccDNA loci by mapping to a reference genome.
 ## Usage
 
 ```
-usage: python eccFinder_map-ont.py <reference.idx> <query.fq> (options)
+usage: ecc_finder.py map-ont <reference.idx> <query.fq> (option)
 
 A tool to detect eccDNA loci using ONT sequencing
 
 positional arguments:
-  <reference.idx>    index file of reference genome
-  <query.fq>         query fastq file (uncompressed or bgzipped)
+  <reference.idx>       index file of reference genome
+  <query.fq>            query fastq file (uncompressed or bgzipped)
 
 optional arguments:
-  -h, --help         show this help message and exit
+  -h, --help            show this help message and exit
 
 map options:
-  -t INT             number of CPU threads for mapping mode
-  -m PATH            long read executable [minimap2]
-  --mm2-params STR   minimap2 parameters ['-x map-ont']
-  -q INT             minimum query length [200]
-  -a INT             minimum alignment length [200]
-  -g INT             maximum distance between significant site [100]
+  -t INT                number of CPU threads for mapping mode
+  -mm2 PATH             long read executable [minimap2]
+  --mm2-params STR      minimap2 parameters ['-x map-ont']
+  -l INT                minimum query length [200]
+  -a INT                minimum alignment length [200]
+  -5 STR, --five-prime STR
+                        5' adapter sequence (sense strand) [NULL]
+  -3 STR, --three-prime STR
+                        3' adapter sequence (anti-sense strand) [NULL]
+  -f STR, --ada-mat-rat STR
+                        minimum match ratio of adapter sequence [0.80]
+
+peak-calling options:
+  -k INT                minimum length of a peak [200]
+  -d INT                maximum distance between signif. sites [1000]
+  -p FLT                maximum p-value [0.01]
+  -q FLT                maximum q-value (FDR-adjusted p-value) [1]
 
 validation options:
-  -r <reference.fa>  reference genome fasta (uncompressed or bgzipped)
-  -c INT             minimum copy number of tandem repeat in a long read [2]
-  -e FLT             maximum allowed divergence rate between two consecutive repeats [0.25]
-  -p INT             minimum period size of tandem repeat (>=2) [30]
-  -P INT             maximum period size of tandem repeat (<=4294967295) [100K], note capital P
-  --min-read INT     filter locus by unique mapped read number [3]
-  --min-bound FLT    filter locus at regions by boundary coverage [0.8]
-  --min-cov FLT      filter locus at regions by raw read coverage [AUTO]
+  -r <reference.fa>     reference genome fasta (uncompressed or bgzipped)
+  -n INT                minimum copy number of tandem repeat in a long read [2]
+  -e FLT                maximum allowed divergence rate between two consecutive repeats [0.25]
+  -s INT                minimum period size of tandem repeat (>=2) [30]
+  -m INT, --min-read INT
+                        filter locus by unique mapped read number [3]
+  -b FLT, --min-bound FLT
+                        filter locus at regions by boundary coverage (# aligned bases / boundary bases)[0.8]
+  -c FLT, --min-cov FLT
+                        filter locus at regions by raw read coverage (# aligned bases / total bases)
 
 output options:
-  -o PATH            output directory [./eccFinder_output]
-  -w                 overwrite intermediate files
-  -x X               add prefix to output [ecc.ont]
+  -o PATH               output directory [./eccFinder_output]
+  -w                    overwrite intermediate files
+  -x X                  add prefix to output [ecc.ont]
+
+** The reference idx and query files are required **
 ```
 
 ### mapping options
@@ -72,7 +87,7 @@ All output is in `eccFinder_output`, or whichever directory `-o` specifies.
 |1  |string|Reference sequence name                   |
 |2  |int   |Reference start on original strand        |
 |3  |int   |Reference start on original strand        |
-|4  |int   |circular read number at the locus         |
-|5  |int   |repeat units of all circular reads        |
-|6  |int   |read coverage at the locus                |
-|7  |int   |eccDNA sequence length                    |
+|4  |int   |Circular read number at the locus         |
+|5  |int   |Repeat units of all circular reads        |
+|6  |int   |Read coverage at the locus                |
+|7  |int   |EccDNA sequence length                    |
