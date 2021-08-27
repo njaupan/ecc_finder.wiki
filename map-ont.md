@@ -62,7 +62,7 @@ Use `-a` to set minimum alignment length for query to remove satellites, 200bp a
 
 ## validating options
 
-Except for satellites, when performing self-alignment, linear reads will not repeat itself while circular reads will be repeated two or more times because it goes through the rolling circle amplification experimentally.
+Except for long reads of satellites, when performing self-alignment, linear reads will not repeat itself while circular reads will be repeated two or more times because it goes through the rolling circle amplification experimentally.
 
 Therefore, the circular sequence will have a sub-read alignment in the same direction, and this sub-read alignment will be repeated two or more times on the same boundary.
 
