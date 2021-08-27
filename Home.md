@@ -23,18 +23,18 @@ Validation
 
 There are four modes to analyze eccDNA from different biotechnologies
 
-## Long-read-mapping
+## <a name="Long-read-mapping"></a>Long-read-mapping
 
 Algorithm and usage in details, please see the [Long-read-mapping](https://github.com/njaupan/ecc_finder/wiki/Long-read-mapping)
 
-## <a name="Long-read-mapping"></a>Short-read-mapping
+## <a name="Short-read-mapping"></a>Short-read-mapping
 
 Algorithm and usage in details, please see the [Short-read-mapping](https://github.com/njaupan/ecc_finder/wiki/Short-read-mapping)
 
-## <a name="Long-read-mapping"></a>Long-read-assembly
+## <a name="Long-read-assembly"></a>Long-read-assembly
 
 Algorithm and usage in details, please see the [Long-read-assembly](https://github.com/njaupan/ecc_finder/wiki/Long-read-assembly)
 
-## <a name="Long-read-mapping"></a>Short-read-assembly
+## <a name="Short-read-assembly"></a>Short-read-assembly
 
 Algorithm and usage in details, please see the [Short-read-assembly](https://github.com/njaupan/ecc_finder/wiki/Short-read-assembly)
