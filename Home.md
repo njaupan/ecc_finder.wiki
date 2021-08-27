@@ -1,11 +1,16 @@
 Welcome to the ecc_finder wiki!
 
-We previously developed the mobilome-seq that selectively sequence extrachromosomal circular DNA (eccDNA) forms of actively transposing transposable elements (TEs) in order to characterize active TEs in any plant or animal tissue (Lanciano et al.  PLoS Genetics, 2017).
+Extrachromosomal circular DNA (eccDNA) has been observed in different species for decades, and more and more evidence shows
+that this specific type of DNA molecules may play an important role in rapid adaptation. Therefore, characterizing the full landscape of eccDNA has become critical, and there are several protocols for enriching eccDNAs and performing short-read or long-read sequencing. 
+
+However, there is currently no available bioinformatic tool to identify eccDNAs from Nanopore reads. More importantly, the current tools based on Illumina short reads lack an efficient standardized pipeline notably to identify eccDNA originating from repeated loci and cannot be applied to very large genomes. Here we introduce a comprehensive tool to solve both of these two issues. 
+
+ecc_finder works well on eccDNA-seq data (either mobilome-seq, Circle-Seq and CIDER-seq) from Arabidopsis, human, and wheat (with genome sizes ranging from 120 Mb to 17 Gb).
 
 ecc_finder is dedicated to 
 1) identify eccDNA from Nanopore reads; 
 2) identify eccDNA from from Illumina paried end short reads; 
-3) provide bona fide locus boundary of eccDNA-producing loci to investigate the origins of eccDNAs.
+3) provide bona fide locus boundary of eccDNA-producing loci to investigate the origins of eccDNAs;
 
 Validation 
 
