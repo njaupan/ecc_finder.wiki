@@ -2,32 +2,6 @@ ecc_finder Version: [v1.0.0](https://github.com/njaupan/ecc_finder/tag/v1.0.0)
 
 ecc_finder identifies eccDNA loci using short and long reads.
 
-## Long read mapping 
-
-To identify eccDNA loci by mapping to a reference genome.
-
-### Algorithm overview
-<img width="453" alt="Long read pipeline algorithm overview" src="https://github.com/njaupan/ecc_finder/blob/main/log/Long_read_pipeline.png">
-
-### Usage 
-Usage in details, please see the [map-ont](https://github.com/njaupan/ecc_finder/wiki/map-ont)
-
-```
-usage: ecc_finder.py map-ont <reference.idx> <query.fq> (option)
-
-```
-
-## Short read mapping 
-### Algorithm overview
-<img width="453" alt="Long read pipeline algorithm overview" src="https://github.com/njaupan/ecc_finder/blob/main/log/Short_read_pipeline.png">
-
-### Usage 
-Usage in details, please see the [map-sr](https://github.com/njaupan/ecc_finder/wiki/map-sr)
-
-```
-usage: ecc_finder.py map-sr <reference.idx> <query.fq> (option)
-
-```
 ## Long read assembly 
 
 <img width="353" alt="Long read pipeline algorithm overview" src="https://github.com/njaupan/ecc_finder/blob/main/log/Long_read_assembly.png">
@@ -36,16 +10,6 @@ usage: ecc_finder.py map-sr <reference.idx> <query.fq> (option)
 
 ```
 usage: ecc_finder.py asm-ont <query.fq> (option)
-
-```
-## Short read assembly 
-
-<img width="353" alt="Long read pipeline algorithm overview" src="https://github.com/njaupan/ecc_finder/blob/main/log/Assembly.png">
-
-### Usage 
-
-```
-usage: ecc_finder.py asm-sr <query.fq> (option)
 
 ```
 
