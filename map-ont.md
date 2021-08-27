@@ -54,7 +54,7 @@ output options:
 ## mapping options
 ecc_finder maps sequences in `<query.fa>` to the index file of reference `<reference.idx>`. The <query.fa> files can be uncompressed or bgzipped. 
 
-Note that, please call `-g yes` for the reference genome whose genome size is greater than 4G. The `--split-prefix` parameter will be used in minimap2 to generate the proper SAM file with a header.
+Please call `-g yes` for the reference genome whose genome size is greater than 4G. The `--split-prefix=tmp` parameter will be used in minimap2 to generate the proper SAM file with a header.
 
 According to minimap2, "By default, minimap2 indexes 4 billion reference bases (4Gb) in a batch and map all reads against each reference batch. Given a reference longer than 4Gb, minimap2 is unable to see all the sequences and thus can't produce a correct SAM header. In this case, minimap2 doesn't output any SAM header." And therefore one solution is to increase index more reference bases in a batch, which is preferred if your machine has enough memory. Another solution is to use the --split-prefix option in a command line. 
 
