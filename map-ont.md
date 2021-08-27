@@ -38,7 +38,7 @@ validation options:
   -r <reference.fa>  reference genome fasta (uncompressed or bgzipped)
   -n INT             minimum copy number of tandem repeat in a long read [2]
   -e FLT             maximum allowed divergence rate between two consecutive repeats [0.25]
-  -s INT             minimum period size of tandem repeat (>=2) [30]
+  -s INT             minimum period size of tandem repeat (>=2) [100]
   --min-read INT     filter locus by unique mapped read number [3]
   --min-bound FLT    filter locus at regions by boundary coverage (# aligned bases / boundary bases)[0.8]
   --min-cov FLT      filter locus at regions by raw read coverage (# aligned bases / total bases)
@@ -59,6 +59,14 @@ Please call `-g yes` for the reference genome whose genome size is greater than 
 According to minimap2, "By default, minimap2 indexes 4 billion reference bases (4Gb) in a batch and map all reads against each reference batch. Given a reference longer than 4Gb, minimap2 is unable to see all the sequences and thus can't produce a correct SAM header. In this case, minimap2 doesn't output any SAM header." And therefore one solution is to increase index more reference bases in a batch, which is preferred if your machine has enough memory. Another solution is to use the --split-prefix option in a command line. 
 
 Use `-a` to set minimum alignment length for query to remove satellites. 
+
+## validating options
+
+Except for satellites, when performing self-alignment, linear reads will not repeat itself while circular reads will be repeated two or more times because it goes through the rolling circle amplification experimentally.
+
+Therefore, the circular sequence will have a sub-read alignment in the same direction, and this sub-read alignment will be repeated two or more times on the same boundary.
+
+Increase the value in `--min-read ` to produce locus with more supported number of tandemly repeated long reads. 
 
 ## input/output options
 By default, ecc_finder places all output and intermediate files in a directory named `eccFinder_output `, but this can be changed with `-o`. ecc_finder will not overwrite intermediate files that already exist in the output directory. This is to save time producing expensive alignment files. Users can set `-w` to overwrite any preexisting files.
