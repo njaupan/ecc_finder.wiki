@@ -56,9 +56,7 @@ ecc_finder maps sequences in `<query.fa>` to the index file of reference `<refer
 
 When invoking "-g yes" for a reference genome size larger than 4G, `--split-prefix` optoin will be used for minimap2 paramater to produing a proper SAM file with a header. 
 
-According to minimap2, "By default, minimap2 indexes 4 billion reference bases (4Gb) in a batch and map all reads against each reference batch. Given a reference longer than 4Gb, minimap2 is unable to see all the sequences and thus can't produce a correct SAM header. In this case, minimap2 doesn't output any SAM header. "
-One solution is to increase index more reference bases in a batch, which is preferred if your machine has enough memory. 
-Another solution is to use the --split-prefix option in a command line. 
+According to minimap2, "By default, minimap2 indexes 4 billion reference bases (4Gb) in a batch and map all reads against each reference batch. Given a reference longer than 4Gb, minimap2 is unable to see all the sequences and thus can't produce a correct SAM header. In this case, minimap2 doesn't output any SAM header." And therefore one solution is to increase index more reference bases in a batch, which is preferred if your machine has enough memory. Another solution is to use the --split-prefix option in a command line. 
 
 Use `-a` to set minimum alignment length for query to remove satellites. 
 
