@@ -23,7 +23,7 @@ optional arguments:
 map options:
   -t INT             number of CPU threads for mapping mode
   -mm2 PATH          long read executable [minimap2]
-  -g STR             reference genome size longer than 4Gb 'yes' or 'no'
+  -g STR             reference genome size larger than 4Gb [yes or no]
   -q INT             minimum query length [200]
   -a INT             minimum alignment length [200]
   --five-prime STR   5' adapter sequence (sense strand) [NULL]
