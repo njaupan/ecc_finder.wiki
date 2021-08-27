@@ -9,7 +9,7 @@ To identify eccDNA loci by mapping to a reference genome.
 ## Usage
 
 ```
-usage: ecc_finder.py map-ont <reference.idx> <query.fq> -g no (option)
+usage: ecc_finder.py map-ont <reference.idx> <query.fq> (option)
 
 A tool to detect eccDNA loci using ONT sequencing
 
@@ -23,7 +23,7 @@ optional arguments:
 map options:
   -t INT             number of CPU threads for mapping mode
   -mm2 PATH          long read executable [minimap2]
-  -g STR             reference genome size larger than 4Gb [yes or no]
+  -g STR             reference genome size larger than 4Gb [yes]
   -q INT             minimum query length [200]
   -a INT             minimum alignment length [200]
   --five-prime STR   5' adapter sequence (sense strand) [NULL]
@@ -54,7 +54,7 @@ output options:
 ## mapping options
 ecc_finder maps sequences in `<query.fa>` to the index file of reference `<reference.idx>`. The <query.fa> files can be uncompressed or bgzipped. 
 
-When invoking "-g yes" for a reference genome size larger than 4G, `--split-prefix` optoin will be used for minimap2 paramater to produing a proper SAM file with a header. 
+Please note that please call "-g yes" for the reference genome whose genome size is greater than 4G. The `--split-prefix` parameter will be used in minimap2 to generate the proper SAM file with a header.
 
 According to minimap2, "By default, minimap2 indexes 4 billion reference bases (4Gb) in a batch and map all reads against each reference batch. Given a reference longer than 4Gb, minimap2 is unable to see all the sequences and thus can't produce a correct SAM header. In this case, minimap2 doesn't output any SAM header." And therefore one solution is to increase index more reference bases in a batch, which is preferred if your machine has enough memory. Another solution is to use the --split-prefix option in a command line. 
 
