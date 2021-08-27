@@ -23,7 +23,7 @@ Validation
 
 There are four modes to analyze eccDNA from different biotechnologies
 
-## <a name="Long-read-mapping"></a>[Long-read-mapping](https://github.com/njaupan/ecc_finder/wiki/Long-read-mapping)
+## Long-read-mapping
 
 Algorithm and usage in details, please see the [Long-read-mapping](https://github.com/njaupan/ecc_finder/wiki/Long-read-mapping)
 
