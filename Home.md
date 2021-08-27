@@ -16,3 +16,7 @@ Validation
 <img width="433" alt="ecc_finder_pipeline" src="https://user-images.githubusercontent.com/8072119/130788739-9d5a5fe8-f971-47c6-926a-8b8e3d1716b4.png">
 
 Therefore, there are four modes to analyze eccDNA from different biotechnologies
+
+## <a name="Long-read-map"></a>Long-read-map
+
+Algorithm and usage in details, please see the [map-ont](https://github.com/njaupan/ecc_finder/wiki/map-ont)
