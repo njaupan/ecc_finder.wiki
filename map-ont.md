@@ -14,53 +14,52 @@ usage: ecc_finder.py map-ont <reference.idx> <query.fq> (option)
 A tool to detect eccDNA loci using ONT sequencing
 
 positional arguments:
-  <reference.idx>       index file of reference genome
-  <query.fq>            query fastq file (uncompressed or bgzipped)
+  <reference.idx>    index file of reference genome
+  <query.fq>         query fastq file (uncompressed or bgzipped)
 
 optional arguments:
-  -h, --help            show this help message and exit
+  -h, --help         show this help message and exit
 
 map options:
-  -t INT                number of CPU threads for mapping mode
-  -mm2 PATH             long read executable [minimap2]
-  --mm2-params STR      minimap2 parameters ['-x map-ont']
-  -l INT                minimum query length [200]
-  -a INT                minimum alignment length [200]
-  -5 STR, --five-prime STR
-                        5' adapter sequence (sense strand) [NULL]
-  -3 STR, --three-prime STR
-                        3' adapter sequence (anti-sense strand) [NULL]
-  -f STR, --ada-mat-rat STR
-                        minimum match ratio of adapter sequence [0.80]
+  -t INT             number of CPU threads for mapping mode
+  -mm2 PATH          long read executable [minimap2]
+  -g STR             reference genome size longer than 4Gb 'yes' or 'no'
+  -q INT             minimum query length [200]
+  -a INT             minimum alignment length [200]
+  --five-prime STR   5' adapter sequence (sense strand) [NULL]
+  --three-prime STR  3' adapter sequence (anti-sense strand) [NULL]
 
 peak-calling options:
-  -k INT                minimum length of a peak [200]
-  -d INT                maximum distance between signif. sites [1000]
-  -p FLT                maximum p-value [0.01]
-  -q FLT                maximum q-value (FDR-adjusted p-value) [1]
+  -l INT             minimum length of a peak [200]
+  -d INT             maximum distance between signif. sites [1000]
+  -p FLT             maximum p-value [0.05]
 
 validation options:
-  -r <reference.fa>     reference genome fasta (uncompressed or bgzipped)
-  -n INT                minimum copy number of tandem repeat in a long read [2]
-  -e FLT                maximum allowed divergence rate between two consecutive repeats [0.25]
-  -s INT                minimum period size of tandem repeat (>=2) [30]
-  -m INT, --min-read INT
-                        filter locus by unique mapped read number [3]
-  -b FLT, --min-bound FLT
-                        filter locus at regions by boundary coverage (# aligned bases / boundary bases)[0.8]
-  -c FLT, --min-cov FLT
-                        filter locus at regions by raw read coverage (# aligned bases / total bases)
+  -r <reference.fa>  reference genome fasta (uncompressed or bgzipped)
+  -n INT             minimum copy number of tandem repeat in a long read [2]
+  -e FLT             maximum allowed divergence rate between two consecutive repeats [0.25]
+  -s INT             minimum period size of tandem repeat (>=2) [30]
+  --min-read INT     filter locus by unique mapped read number [3]
+  --min-bound FLT    filter locus at regions by boundary coverage (# aligned bases / boundary bases)[0.8]
+  --min-cov FLT      filter locus at regions by raw read coverage (# aligned bases / total bases)
 
 output options:
-  -o PATH               output directory [./eccFinder_output]
-  -w                    overwrite intermediate files
-  -x X                  add prefix to output [ecc.ont]
+  -o PATH            output directory [./eccFinder_output]
+  -w                 overwrite intermediate files
+  -x X               add prefix to output [ecc.ont]
 
 ** The reference idx and query files are required **
 ```
 
 ## mapping options
 ecc_finder maps sequences in `<query.fa>` to the index file of reference `<reference.idx>`. The <query.fa> files can be uncompressed or bgzipped. 
+
+When invoking "-g yes" for a reference genome size larger than 4G, `--split-prefix` optoin will be used for minimap2 paramater to produing a proper SAM file with a header. 
+
+According to minimap2, "By default, minimap2 indexes 4 billion reference bases (4Gb) in a batch and map all reads against each reference batch. Given a reference longer than 4Gb, minimap2 is unable to see all the sequences and thus can't produce a correct SAM header. In this case, minimap2 doesn't output any SAM header. "
+One solution is to increase index more reference bases in a batch, which is preferred if your machine has enough memory. 
+Another solution is to use the --split-prefix option in a command line. 
+
 Use `-a` to set minimum alignment length for query to remove satellites. 
 
 ## input/output options
