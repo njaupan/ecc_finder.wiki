@@ -52,13 +52,13 @@ output options:
 ```
 
 ## mapping options
-ecc_finder maps sequences in `<query.fa>` to the index file of reference `<reference.idx>`. The <query.fa> files can be uncompressed or bgzipped. 
+ecc_finder maps sequences in `<query.fa>` to the index file of reference `<reference.idx>`. The `<query.fa>` files can be uncompressed or bgzipped. 
 
 Please call `-g yes` for the reference genome whose genome size is greater than 4G. The `--split-prefix=tmp` parameter will be used in minimap2 to generate the proper SAM file with a header.
 
 According to minimap2, "By default, minimap2 indexes 4 billion reference bases (4Gb) in a batch and map all reads against each reference batch. Given a reference longer than 4Gb, minimap2 is unable to see all the sequences and thus can't produce a correct SAM header. In this case, minimap2 doesn't output any SAM header." And therefore one solution is to increase index more reference bases in a batch, which is preferred if your machine has enough memory. Another solution is to use the --split-prefix option in a command line. 
 
-Use `-a` to set minimum alignment length for query to remove satellites. 
+Use `-a` to set minimum alignment length for query to remove satellites, 200bp as default. 
 
 ## validating options
 
@@ -66,10 +66,11 @@ Except for satellites, when performing self-alignment, linear reads will not rep
 
 Therefore, the circular sequence will have a sub-read alignment in the same direction, and this sub-read alignment will be repeated two or more times on the same boundary.
 
-Increase the value in `--min-read ` to produce locus with more supported number of tandemly repeated long reads. 
+Increase the value in `--min-read ` will produce locus with more supported number of tandemly repeated long reads, 3 as default. 
 
 ## input/output options
 By default, ecc_finder places all output and intermediate files in a directory named `eccFinder_output `, but this can be changed with `-o`. ecc_finder will not overwrite intermediate files that already exist in the output directory. This is to save time producing expensive alignment files. Users can set `-w` to overwrite any preexisting files.
+
 Use the `-x` option to add the "ecc.ont" prefix to each sequence in the output.
 
 ## output
