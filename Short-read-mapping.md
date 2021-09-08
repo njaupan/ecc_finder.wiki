@@ -46,6 +46,8 @@ output options:
 
 ```
 
+Note that, you can choose your favorite short-read aligner (bwa, bowtie2, segemehl or minimap2), and the default is bwa.
+
 ## Output
 All output is in `eccFinder_output`, or whichever directory `-o` specifies.
 
