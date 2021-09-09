@@ -6,7 +6,7 @@
 ### Usage 
 
 ```
-usage: ecc_finder.py map-sr <reference.idx> <query.fq>
+usage: ecc_finder.py map-sr <reference.idx> <query.fq1> <query.fq2>
 
 A tool to detect eccDNA loci using Illumina read sequencing
 
@@ -20,13 +20,13 @@ optional arguments:
 
 map options:
   -t INT                number of CPU threads for mapping mode
-  --aligner PATH        short read aligner executable ('bwa', 'bowtie2','segemehl','minimap2') [bwa]
-  --bwa-params STR      space delimted bwa parameters [' mem ']
+  --aligner PATH        short read aligner executable ('bwa', 'bowtie2','segemehl.x','minimap2') [bwa]
+  --bwa-params STR      space delimted bwa parameters ['mem']
   --bowtie2-params STR  space delimted bowtie2 parameters ['--end-to-end -k 1 --sensitive']
   --segemehl-params STR
-                        space delimted segemehl parameters ['-S -A 95 -W 95 -U 24 -Z 25 -t 8']
+                        space delimted segemehl parameters ['-S -A 95 -W 95 -U 24 -Z 25']
   --minimap2-params STR
-                        space delimted minimap2 parameters [' -ax sr ']
+                        space delimted minimap2 parameters ['-ax sr']
   -g STR                reference genome size larger than 4Gb [yes]
 
 peak-calling options:
