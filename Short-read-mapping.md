@@ -50,13 +50,13 @@ Note that, you can choose your favorite short-read aligner (bwa, bowtie2, segeme
 
 ## False positive loci
 
-<img width="453" alt="False positive loci example" 
+<img width="493" alt="False positive loci example (HS1)" 
 src="https://github.com/njaupan/ecc_finder/blob/main/log/false_positive_loci1.png">
 
-<img width="453" alt="False positive loci example" 
+<img width="493" alt="False positive loci example (HS2)" 
 src="https://github.com/njaupan/ecc_finder/blob/main/log/false_positive_loci2.png">
 
-Figure X. Detection of false positive loci from ONSEN/ATCOPIA78 members in the heat-stressed Arabidopsis (HS1, HS2). RR&LL:  Illumina sequenced read pairs align in the same orientation with respect to reference. RL: Illumina sequenced read pairs align in an outward-facing order with respect to reference that indicate discordant reads. 
+Examples of false positive loci from ONSEN/ATCOPIA78 members in the heat-stressed Arabidopsis (HS1, HS2). RR&LL:  Illumina sequenced read pairs align in the same orientation with respect to reference. RL: Illumina sequenced read pairs align in an outward-facing order with respect to reference that indicate discordant reads. 
 
 The only one split read pair (coloured by blue) did not share the same loci with discordant reads in sample HS1, and there is no discordant reads in sample HS2, indicating false positive loci.
 
