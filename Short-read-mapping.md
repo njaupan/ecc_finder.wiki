@@ -50,7 +50,7 @@ Note that, you can choose your favorite short-read aligner (bwa, bowtie2, segeme
 
 ## False positive loci
 
-<img width="493" alt="False positive loci example (HS1)" 
+<img width="473" alt="False positive loci example (HS1)" 
 src="https://github.com/njaupan/ecc_finder/blob/main/log/false_positive_loci1.png">
 
 <img width="493" alt="False positive loci example (HS2)" 
