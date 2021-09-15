@@ -49,6 +49,10 @@ output options:
 Note that, you can choose your favorite short-read aligner (bwa, bowtie2, segemehl or minimap2), and the default is bwa.
 
 ## Output
+
+src="https://github.com/njaupan/ecc_finder/blob/main/log/false_positive_loci.png">
+
+
 All output is in `eccFinder_output`, or whichever directory `-o` specifies.
 
 **ecc.sr.fasta**
