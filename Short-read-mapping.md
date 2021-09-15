@@ -48,10 +48,15 @@ output options:
 
 Note that, you can choose your favorite short-read aligner (bwa, bowtie2, segemehl or minimap2), and the default is bwa.
 
-## Output
+## Falsevpositive loci
 
 src="https://github.com/njaupan/ecc_finder/blob/main/log/false_positive_loci.png">
 
+Figure X. Detection of false positive loci from ONSEN/ATCOPIA78 members in the heat-stressed Arabidopsis (HS1, HS2). RR&LL:  Illumina sequenced read pairs align in the same orientation with respect to reference. RL: Illumina sequenced read pairs align in an outward-facing order with respect to reference that indicate discordant reads. 
+
+The only one split read pair (coloured by blue) did not share the same loci with discordant reads in sample HS1, and there is no discordant reads in sample HS2, indicating false positive loci.
+
+## Output
 
 All output is in `eccFinder_output`, or whichever directory `-o` specifies.
 
