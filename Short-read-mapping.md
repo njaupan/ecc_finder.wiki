@@ -50,11 +50,8 @@ Note that, you can choose your favorite short-read aligner (bwa, bowtie2, segeme
 
 ## False positive loci
 
-<img width="453" alt="False positive loci example (HS1)" 
-src="https://github.com/njaupan/ecc_finder/blob/main/log/false_positive_loci1.png">
-
-<img width="493" alt="False positive loci example (HS2)" 
-src="https://github.com/njaupan/ecc_finder/blob/main/log/false_positive_loci2.png">
+<img width="453" alt="False positive loci example" 
+src="https://github.com/njaupan/ecc_finder/blob/main/log/false_positive_loci.png">
 
 For a given family of Long Terminal Repeats (LTR) retrotransposons producing eccDNA for instance, all copies belonging to the same family and sharing the same LTR sequences will produce alignments of split and discordant reads at their boundaries. Only the copies producing bona fide eccDNA will thus display an even distribution of split and discordant reads throughout their internal region. 
 
