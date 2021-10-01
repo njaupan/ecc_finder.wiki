@@ -50,9 +50,6 @@ Note that, you can choose your favorite short-read aligner (bwa, bowtie2, segeme
 
 ## False positive loci
 
-<img width="993" alt="False positive loci example" 
-src="https://github.com/njaupan/ecc_finder/blob/main/log/false_positive_loci.png">
-
 For a given family of Long Terminal Repeats (LTR) retrotransposons producing eccDNA for instance, all copies belonging to the same family and sharing the same LTR sequences will produce alignments of split and discordant reads at their boundaries. Only the copies producing bona fide eccDNA will thus display an even distribution of split and discordant reads throughout their internal region. 
 
 Examples of false positive loci from ONSEN/ATCOPIA78 members in the heat-stressed Arabidopsis (HS1, HS2). RR&LL:  Illumina sequenced read pairs align in the same orientation with respect to reference. RL: Illumina sequenced read pairs align in an outward-facing order with respect to reference that indicate discordant reads. 
