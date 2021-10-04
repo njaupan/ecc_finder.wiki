@@ -9,7 +9,7 @@ ecc_finder identifies eccDNA loci using short and long reads.
 ### Usage 
 
 ```
-usage: ecc_finder.py asm-ont <query.fq> (option)
+usage: python ecc_finder.py asm-ont <query.fq> (option)
 
 ```
 
