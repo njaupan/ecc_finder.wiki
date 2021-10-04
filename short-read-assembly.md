@@ -5,7 +5,7 @@
 ### Usage 
 
 ```
-usage: ecc_finder.py asm-sr <query.fq> (option)
+usage: python ecc_finder.py asm-sr <query.fq> (option)
 
 ```
 
