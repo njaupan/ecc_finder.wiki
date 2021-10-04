@@ -9,7 +9,7 @@ To identify eccDNA loci by mapping to a reference genome.
 ## Usage
 
 ```
-usage: ecc_finder.py map-ont <reference.idx> <query.fq> (option)
+usage: python ecc_finder.py map-ont <reference.idx> <query.fq> -r reference.fasta (option)
 
 A tool to detect eccDNA loci using ONT sequencing
 
