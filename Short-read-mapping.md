@@ -6,7 +6,7 @@
 ### Usage 
 
 ```
-usage: ecc_finder.py map-sr <reference.idx> <query.fq1> <query.fq2>
+usage: python ecc_finder.py map-sr <reference.idx> <query.fq1> <query.fq2> -r reference.fasta (option)
 
 A tool to detect eccDNA loci using Illumina read sequencing
 
