@@ -48,7 +48,7 @@ All output is in `eccFinder_asm_output`, or whichever directory `-o` specifies.
 |Col|Type  |Description                                                                             |
 |--:|:----:|:---------------------------------------------------------------------------------------|
 |1  |file  |Assembly FASTA file of the eccDNA sequence: ecc.asm.{ont,sr}.fasta                      |
-|2  |file  |Cluster file of assembly: ecc.{ont,sr}.site.bed                                         |
+|2  |file  |Cluster file of the assembly: ecc.asm.{ont,sr}.site.bed                                 |
 |3  |file  |Consensus FASTA file of the reads with tandem repeat pattern: ecc.asm.{ont,sr}.cons.fa  |
 |4  |file  |Cluster file of the tandem repeat clustering: ecc.asm.{ont,sr}.cluster                  |
 |5  |file  |Clstr file of the tandem repeat clustering: ecc.asm.{ont,sr}.clstr                      |
