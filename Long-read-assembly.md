@@ -40,8 +40,6 @@ output options:
 ** The query files are required **
 
 ```
-
-## Output
 ## Output
 All output is in `eccFinder_asm_output`, or whichever directory `-o` specifies.
 
