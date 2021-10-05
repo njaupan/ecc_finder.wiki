@@ -74,12 +74,26 @@ Use the `-x` option to add the "ecc.ont" prefix to each sequence in the output.
 
 ## output
 All output is in `eccFinder_output`, or whichever directory `-o` specifies.
+## Output
+All output is in `eccFinder_output`, or whichever directory `-o` specifies.
 
-**Ecc.ont.fasta**
+**Overview**
 
->The eccDNA locus in FASTA format.
+|Col|Type  |Description                                                  |
+|--:|:----:|:------------------------------------------------------------|
+|1  |folder|Folder containing alignment files (align_files)              |
+|2  |folder|Folder containing peak calling files (peak_files)            |
+|3  |file  |CSV file of the eccDNA loci: ecc.{ont,sr}.csv                |
+|4  |file  |FASTA file of the eccDNA sequence: ecc.{ont,sr}.fasta        |
+|5  |file  |BED file of genomic enriched sites: ecc.{ont,sr}.site.bed|
+|6  |file  |Plot of the size distribution: ecc.{ont,sr}.distribution.png |
 
-**Ecc.ont.csv**
+
+**ecc.{ont,sr}.fasta **
+
+>The eccDNA sequence in FASTA format.
+
+**ecc.{ont,sr}.csv **
 
 >The eccDNA locus in csv format.
 
@@ -93,7 +107,7 @@ All output is in `eccFinder_output`, or whichever directory `-o` specifies.
 |6  |int   |Read coverage at the locus                |
 |7  |int   |EccDNA sequence length                    |
 
-**ecc_finder.png**
+**ecc.{ont,sr}.distribution.png**
 
 >The Size distribution of detected eccDNA in png format.
 
