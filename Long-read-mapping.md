@@ -72,8 +72,6 @@ By default, ecc_finder places all output and intermediate files in a directory n
 
 Use the `-x` option to add the "ecc.ont" prefix to each sequence in the output.
 
-## output
-All output is in `eccFinder_output`, or whichever directory `-o` specifies.
 ## Output
 All output is in `eccFinder_output`, or whichever directory `-o` specifies.
 
