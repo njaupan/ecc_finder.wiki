@@ -51,7 +51,7 @@ output options:
 ```
 
 ## video explanation
-Example: run ecc_finder using test samples in the folder test_samples, see the [Video](https://www.youtube.com/watch?v=QUWFUZ19-yw).
+Example run: using test samples from Arabidopsis in the folder test_samples, see the [Video](https://www.youtube.com/watch?v=QUWFUZ19-yw).
 
 ## mapping options
 ecc_finder maps sequences in `<query.fa>` to the index file of reference `<reference.idx>`. The `<query.fa>` files can be uncompressed or bgzipped. 
