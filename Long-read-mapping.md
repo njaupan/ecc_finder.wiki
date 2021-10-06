@@ -50,9 +50,6 @@ output options:
 ** The reference fasta, idx and query files are required **
 ```
 
-## video explanation
-Example run: using test samples from Arabidopsis in the folder test_samples, see the [Video](https://www.youtube.com/watch?v=QUWFUZ19-yw).
-
 ## mapping options
 ecc_finder maps sequences in `<query.fa>` to the index file of reference `<reference.idx>`. The `<query.fa>` files can be uncompressed or bgzipped. 
 
