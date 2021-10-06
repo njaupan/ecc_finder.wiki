@@ -1,9 +1,11 @@
-## Short read mapping 
+ecc_finder Version: [v1.0.0](https://github.com/njaupan/ecc_finder/tag/v1.0.0)
 
-### Algorithm overview.
+To identify eccDNA loci by mapping to a reference genome.
+
+## Algorithm overview.
 <img width="453" alt="Long read pipeline algorithm overview" src="https://github.com/njaupan/ecc_finder/blob/main/log/Short_read_pipeline.png">
 
-### Usage 
+## Usage 
 
 ```
 usage: python ecc_finder.py map-sr <reference.idx> <query.fq1> <query.fq2> -r reference.fasta (option)
@@ -83,3 +85,7 @@ All output is in `eccFinder_output`, or whichever directory `-o` specifies.
 >The Size distribution of detected eccDNA in png format.
 
 <img width="353" alt="Size_distribution" src="https://github.com/njaupan/ecc_finder/blob/main/log/Size_distribution.png">
+
+# Video
+
+Run Example2: watch the video [Short-read-mapping_Video_example](https://www.youtube.com/watch?v=XnIvlHGYQvw) using the Arabidopsis eccDNA sequencing subsample in the folder test_samples.
