@@ -113,3 +113,6 @@ All output is in `eccFinder_output`, or whichever directory `-o` specifies.
 >The Size distribution of detected eccDNA in png format.
 
 <img width="353" alt="Size_distribution" src="https://github.com/njaupan/ecc_finder/blob/main/log/Size_distribution.png">
+
+## Video
+Run Example1: watch the video [Long-read-mapping_Video_example](https://www.youtube.com/watch?v=QUWFUZ19-yw) using the Arabidopsis eccDNA sequencing subsample in the folder test_samples.
