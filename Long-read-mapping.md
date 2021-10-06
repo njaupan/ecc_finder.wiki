@@ -67,13 +67,10 @@ Therefore, the circular sequence will have a sub-read alignment in the same dire
 
 Increase the value in `--min-read ` will produce locus with more supported number of tandemly repeated long reads, 3 as default. 
 
-## input/output options
-By default, ecc_finder places all output and intermediate files in a directory named `eccFinder_output `, but this can be changed with `-o`. ecc_finder will not overwrite intermediate files that already exist in the output directory. This is to save time producing expensive alignment files. Users can set `-w` to overwrite any preexisting files.
+## Output
+By default, ecc_finder places all output and intermediate files in a directory named `eccFinder_output `, but this can be changed with `-o`. ecc_finder will not overwrite intermediate files that already exist in the output directory. This is to save time producing expensive alignment files. 
 
 Use the `-x` option to add the "ecc.ont" prefix to each sequence in the output.
-
-## Output
-All output is in `eccFinder_output`, or whichever directory `-o` specifies.
 
 **Overview**
 
