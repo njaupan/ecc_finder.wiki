@@ -50,7 +50,7 @@ output options:
 ** The reference fasta, idx and query files are required **
 ```
 
-##Video explanation
+## video explanation
 Example: run ecc_finder using test samples in the folder test_samples, see the [Video](https://www.youtube.com/watch?v=QUWFUZ19-yw).
 
 ## mapping options
