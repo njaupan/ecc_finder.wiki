@@ -43,4 +43,4 @@ All output is in `eccFinder_asm_output`, or whichever directory `-o` specifies.
 |4  |file  |Read fastq file after adapter removal: ecc.asm.sr.{R1,R2}.fastq.gz |
 
 ## Video
-Run Example4: watch the video [Short-read-assembly_Video_example](https://www.youtube.com/watch?v=4fiYcFxxqDQ) using the Arabidopsis eccDNA sequencing subsample in the folder test_samples.
+Run Example4: watch the video [Short-read-assembly_Video_example](https://www.youtube.com/watch?v=vCyjzNrAYXo) using the Arabidopsis eccDNA sequencing subsample in the folder test_samples.
