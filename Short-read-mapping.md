@@ -86,6 +86,6 @@ All output is in `eccFinder_output`, or whichever directory `-o` specifies.
 
 <img width="353" alt="Size_distribution" src="https://github.com/njaupan/ecc_finder/blob/main/log/Size_distribution.png">
 
-# Video
+## Video
 
 Run Example2: watch the video [Short-read-mapping_Video_example](https://www.youtube.com/watch?v=XnIvlHGYQvw) using the Arabidopsis eccDNA sequencing subsample in the folder test_samples.
