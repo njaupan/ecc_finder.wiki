@@ -2,11 +2,9 @@ ecc_finder Version: [v1.0.0](https://github.com/njaupan/ecc_finder/tag/v1.0.0)
 
 ecc_finder identifies eccDNA loci using short and long reads.
 
-## Long read assembly 
-
 <img width="353" alt="Long read pipeline algorithm overview" src="https://github.com/njaupan/ecc_finder/blob/main/log/Long_read_assembly.png">
 
-### Usage 
+## Usage 
 
 ```
 usage: python ecc_finder.py asm-ont <query.fq> (option)
