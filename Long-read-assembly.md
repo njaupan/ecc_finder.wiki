@@ -52,3 +52,6 @@ All output is in `eccFinder_asm_output`, or whichever directory `-o` specifies.
 |3  |file  |Consensus FASTA file of the reads with tandem repeat pattern: ecc.asm.{ont,sr}.cons.fa  |
 |4  |file  |Cluster file of the tandem repeat clustering: ecc.asm.{ont,sr}.cluster                  |
 |5  |file  |Clstr file of the tandem repeat clustering: ecc.asm.{ont,sr}.clstr                      |
+
+## Video
+Run Example3: You can watch the video [Long-read-assembly_Video_example](https://www.youtube.com/watch?v=11O_lkUgOwY) using the Arabidopsis eccDNA sequencing subsample in the folder test_samples.
