@@ -7,8 +7,12 @@ To identify eccDNA loci by mapping to a reference genome.
 
 ## Usage 
 
+Note that because the output from bwa index, it will create 5 files with appendix: reference.fa.bwt, reference.fa.amb, reference.fa.ann, reference.fa.pac and reference.fa.sa
+
+So the <reference.fa> here represents the whole index output for bwa aligner, and "-r reference.fna" represents the reference fasta file
+
 ```
-usage: python ecc_finder.py map-sr <reference.idx> <query.fq1> <query.fq2> -r reference.fasta (option)
+usage: python ecc_finder.py map-sr <reference.fa> <query.fq1> <query.fq2> -r reference.fasta (option)
 
 A tool to detect eccDNA loci using Illumina read sequencing
 
