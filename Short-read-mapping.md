@@ -88,8 +88,7 @@ All output is in `eccFinder_output`, or whichever directory `-o` specifies.
 |3  |int   |Reference end on original strand          |
 |4  |int   |Split read number at the locus            |
 |5  |int   |Discordant read number at the locus       |
-|6  |int   |Read coverage at the locus                |
-|7  |int   |EccDNA sequence length                    |
+|6  |int   |EccDNA sequence length                    |
 
 **ecc_finder.png**
 
